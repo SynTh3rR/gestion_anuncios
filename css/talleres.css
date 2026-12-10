@@ -1,0 +1,284 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.talleres-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 45px 0 60px;
+}
+
+
+/* INTRODUCCIÓN */
+
+.talleres-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.talleres-intro h1 {
+    margin: 0 0 12px;
+    color: #1e3a8a;
+    font-size: 36px;
+}
+
+.talleres-intro p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* GRID DE TALLERES */
+
+.talleres-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+
+/* TARJETA */
+
+.taller-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid #e5e7eb;
+
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.taller-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+/* PARTE SUPERIOR */
+
+.taller-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 18px;
+}
+
+.taller-categoria {
+    background: #dbeafe;
+    color: #1d4ed8;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.taller-estado {
+    background: #dcfce7;
+    color: #15803d;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* TITULO */
+
+.taller-card h2 {
+    margin: 0 0 12px;
+
+    font-size: 23px;
+
+    color: #1e293b;
+}
+
+
+/* DESCRIPCIÓN */
+
+.taller-descripcion {
+    color: #64748b;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    min-height: 68px;
+
+    margin-bottom: 22px;
+}
+
+
+/* INFORMACIÓN */
+
+.taller-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 14px;
+
+    padding: 18px 0;
+
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+
+    font-size: 14px;
+
+    color: #334155;
+}
+
+.info-label {
+    font-size: 12px;
+
+    color: #94a3b8;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+}
+
+
+/* BOTONES */
+
+.taller-actions {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+
+/* BOTÓN VER DETALLES */
+
+.btn-detalle {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 15px;
+
+    background: #f1f5f9;
+
+    color: #334155;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+}
+
+.btn-detalle:hover {
+    background: #66a8ff;
+    color: #edf0f5;
+}
+
+
+/* FORMULARIO INSCRIPCIÓN */
+
+.form-inscripcion {
+    flex: 1;
+
+    margin: 0;
+}
+
+/* SIN TALLERES */
+
+.sin-talleres {
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    background: white;
+
+    padding: 50px 20px;
+
+    border-radius: 15px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.sin-talleres h2 {
+    margin: 0 0 10px;
+
+    color: #334155;
+}
+
+.sin-talleres p {
+    margin: 0;
+
+    color: #64748b;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .talleres-container {
+        width: 92%;
+
+        padding-top: 30px;
+    }
+
+    .talleres-intro h1 {
+        font-size: 28px;
+    }
+
+    .talleres-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .taller-info {
+        grid-template-columns: 1fr;
+    }
+
+    .taller-actions {
+        flex-direction: column;
+    }
+
+    .form-inscripcion {
+        width: 100%;
+    }
+}

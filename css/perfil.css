@@ -1,0 +1,271 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f4f7fb;
+
+    color: #1f2937;
+}
+
+
+/* CONTENEDOR */
+
+.perfil-container {
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 45px 0 60px;
+}
+
+
+/* INTRO */
+
+.perfil-intro {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.perfil-intro h1 {
+    margin: 0 0 12px;
+
+    color: #1e3a8a;
+
+    font-size: 36px;
+}
+
+.perfil-intro p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 16px;
+}
+
+
+/* TARJETA */
+
+.perfil-card {
+    background: white;
+
+    border-radius: 16px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+
+    overflow: hidden;
+}
+
+
+/* CABECERA */
+
+.perfil-header {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #1e3a8a
+    );
+
+    color: white;
+}
+
+
+.perfil-avatar {
+    width: 80px;
+
+    height: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: white;
+
+    border-radius: 50%;
+
+    font-size: 38px;
+}
+
+
+.perfil-header-info h2 {
+    margin: 0 0 7px;
+
+    font-size: 25px;
+}
+
+
+.perfil-header-info span {
+    color: #dbeafe;
+
+    font-size: 14px;
+}
+
+
+/* INFORMACIÓN */
+
+.perfil-info {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+
+    padding: 30px;
+}
+
+
+.perfil-item {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    padding: 17px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+}
+
+
+.perfil-label {
+    color: #64748b;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+}
+
+
+.perfil-item strong {
+    color: #1e293b;
+
+    font-size: 15px;
+
+    word-break: break-word;
+}
+
+
+/* ACCIONES */
+
+.perfil-actions {
+    display: flex;
+
+    gap: 12px;
+
+    padding: 0 30px 30px;
+}
+
+
+.btn-principal,
+.btn-secundario {
+    flex: 1;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 13px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+}
+
+
+/* BOTÓN PRINCIPAL */
+
+.btn-principal {
+    background: #2563eb;
+
+    color: white;
+}
+
+.btn-principal:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+
+/* BOTÓN SECUNDARIO */
+
+.btn-secundario {
+    background: #f1f5f9;
+
+    color: #334155;
+
+    border: 1px solid #cbd5e1;
+}
+
+.btn-secundario:hover {
+    background: #e2e8f0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .perfil-container {
+        width: 92%;
+
+        padding-top: 30px;
+    }
+
+    .perfil-intro h1 {
+        font-size: 28px;
+    }
+
+    .perfil-header {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .perfil-info {
+        grid-template-columns: 1fr;
+
+        padding: 20px;
+    }
+
+    .perfil-actions {
+        flex-direction: column;
+
+        padding: 0 20px 20px;
+    }
+
+}

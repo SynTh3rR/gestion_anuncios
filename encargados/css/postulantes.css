@@ -1,0 +1,91 @@
+/* Tabla de Postulantes y Participantes */
+.postulantes-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-top: 30px;
+}
+
+.postulantes-card h3 {
+    margin-top: 0;
+    color: #1e293b;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.tabla-postulantes {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-postulantes th {
+    text-align: left;
+    padding: 12px;
+    color: #64748b;
+    font-size: 0.85rem;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.tabla-postulantes td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.95rem;
+}
+
+/* Badges de Estado */
+.badge-estado {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-estado.aceptado {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.badge-estado.pendiente {
+    background-color: #fef9c3;
+    color: #a16207;
+}
+
+.badge-estado.rechazado {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Botones de Acción */
+.btn-accion-rechazar {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.2s;
+}
+
+.btn-accion-rechazar:hover {
+    background-color: #dc2626;
+}
+
+.btn-accion-aceptar {
+    background-color: #22c55e;
+    color: #ffffff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.2s;
+}
+
+.btn-accion-aceptar:hover {
+    background-color: #16a34a;
+}

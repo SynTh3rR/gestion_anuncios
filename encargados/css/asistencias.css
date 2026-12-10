@@ -1,0 +1,160 @@
+/* Layout Principal y Contenedores */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Encabezado e Info del Taller */
+.taller-header-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.taller-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.info-item {
+    background: #f1f5f9;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.info-item strong {
+    display: block;
+    color: #64748b;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+/* Sección Tomar Asistencia */
+.asistencia-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.fecha-selector-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0 20px 0;
+}
+
+.fecha-selector-container input[type="date"] {
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+/* Tabla de Asistencia */
+.tabla-asistencia {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabla-asistencia th {
+    background-color: #f8fafc;
+    color: #475569;
+    text-align: left;
+    padding: 12px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.tabla-asistencia td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+}
+
+/* Botones Presente / Ausente */
+.btn-asistencia-group {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-radio-custom {
+    cursor: pointer;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    user-select: none;
+    transition: all 0.2s ease;
+}
+
+.btn-guardar {
+    background-color: #4f46e5;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-guardar:hover {
+    background-color: #4338ca;
+}
+/* Estilos para hacer clic en las tarjetas */
+.funcion-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.funcion-link:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/* Quita el subrayado y fija el color del texto en las tarjetas */
+a.funcion, 
+.funcion-link {
+    text-decoration: none !important;
+    color: inherit;
+    display: block;
+}
+
+/* Evita que los títulos y párrafos internos se subrayen al pasar el mouse */
+a.funcion h3,
+a.funcion p,
+.funcion-link h3,
+.funcion-link p {
+    text-decoration: none;
+}
+
+/* Efecto hover elegante al pasar el cursor (opcional) */
+a.funcion:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
